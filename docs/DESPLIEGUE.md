@@ -14,9 +14,26 @@ MSW requiere HTTPS en alojamiento remoto. Para desarrollo, los navegadores permi
 
 `vite.config.js` utiliza `base: './'`. Las rutas React se encuentran en el fragmento de la URL mediante `HashRouter`, por lo que el servidor no necesita reescribir rutas. Esto permite alojar el sitio en un subdirectorio, por ejemplo `/fitness-cristian-nahuas-pfy2202/`, y abrir directamente `#/entrenamientos/fuerza-base`.
 
+## GitHub Pages
+
+La aplicación está disponible en [Pulso](https://crnahuas.github.io/fitness-cristian-nahuas-pfy2202/). El repositorio utiliza **GitHub Actions** como origen de publicación de Pages.
+
+Cada cambio en `main` ejecuta las verificaciones. Si pasan, el flujo compila con `npm run build -- --base /fitness-cristian-nahuas-pfy2202/` y publica únicamente el contenido de `dist/`. Las fuentes, imágenes y el Service Worker utilizan esa misma ruta. Las solicitudes de integración ejecutan las pruebas sin publicar.
+
+El trabajo **Publicar GitHub Pages** muestra la URL y el resultado del despliegue en Actions. También se puede iniciar el flujo **Verificar Pulso** manualmente sobre `main`. Para reproducir esa compilación localmente:
+
+```bash
+npm run build -- --base /fitness-cristian-nahuas-pfy2202/
+npm run preview -- --base /fitness-cristian-nahuas-pfy2202/
+```
+
+Abre `http://127.0.0.1:4188/fitness-cristian-nahuas-pfy2202/`. Los enlaces a las rutinas conservan el fragmento, por ejemplo `#/entrenamientos/fuerza-base`.
+
+La configuración sigue el [flujo de publicación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) y la [ruta base recomendada por Vite](https://vite.dev/guide/static-deploy.html#github-pages).
+
 ## Verificación automática
 
-`.github/workflows/verify.yml` ejecuta ESLint, Jest con cobertura y Cypress al recibir cambios o solicitudes de integración en GitHub. Conserva logs, capturas y cobertura como artefactos de la ejecución. No publica el sitio automáticamente.
+`.github/workflows/verify.yml` ejecuta ESLint, Jest con cobertura y Cypress al recibir cambios o solicitudes de integración en GitHub. Conserva logs, capturas y cobertura como artefactos de la ejecución. Después de verificaciones satisfactorias en `main`, prepara el artefacto de Pages y ejecuta la publicación.
 
 Antes de publicar una compilación, ejecuta `npm run evidencias` y, para revisar los motores adicionales, `npm run test:navegadores`. Los resultados deben corresponder a los archivos que se van a publicar.
 

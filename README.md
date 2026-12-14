@@ -2,6 +2,8 @@
 
 Pulso permite explorar entrenamientos, consultar sus ejercicios y organizar un plan de sesiones. El catálogo se obtiene desde una API REST simulada; el detalle, desde una API GraphQL simulada. Ambas responden con Mock Service Worker (MSW), sin instalar un backend.
 
+Aplicación publicada: [Abrir Pulso](https://crnahuas.github.io/fitness-cristian-nahuas-pfy2202/).
+
 Repositorio: [fitness-cristian-nahuas-pfy2202](https://github.com/crnahuas/fitness-cristian-nahuas-pfy2202).
 
 ## Ejecutar
