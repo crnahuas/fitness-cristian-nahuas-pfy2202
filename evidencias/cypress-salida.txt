@@ -1,0 +1,226 @@
+
+> fitness-cristian-nahuas-pfy2202@1.0.0 test:e2e
+> node scripts/ejecutar-cypress.mjs
+
+
+> fitness-cristian-nahuas-pfy2202@1.0.0 build
+> vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 272 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                    0.67 kB │ gzip:   0.39 kB
+dist/assets/index-FLMVXm72.css    33.07 kB │ gzip:   7.38 kB
+dist/assets/index-DHolkDko.js    206.75 kB │ gzip:  67.07 kB
+dist/assets/browser-D2A-lFxn.js  576.61 kB │ gzip: 198.20 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 117ms
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 158 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          1 found (recorridos.cy.js)                                                     │
+  │ Searched:       cypress/e2e/recorridos.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  recorridos.cy.js                                                                (1 of 1)
+
+
+  Pulso: entrenamientos y seguimiento
+    ✓ 01 lista entrenamientos REST y abre los ejercicios GraphQL (693ms)
+    ✓ 02 filtra busca sin tildes y recupera el catálogo (685ms)
+    ✓ 03 valida el registro y agrega una sesión al plan (733ms)
+    ✓ 04 completa revierte conserva al recargar y quita una sesión (2307ms)
+    ✓ 05 informa un error REST y recupera los entrenamientos (985ms)
+    ✓ 06 informa un error GraphQL y recupera la rutina (444ms)
+    ✓ 07 distingue carga catálogo vacío y rutas inexistentes (2187ms)
+    ✓ 10 prioriza sesiones en curso y pendientes sobre el historial (2626ms)
+    ✓ 08 permite planificar en móvil sin desbordamiento (2252ms)
+
+
+  9 passing (21s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        9                                                                                │
+  │ Passing:      9                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  26                                                                               │
+  │ Video:        false                                                                            │
+  │ Duration:     20 seconds                                                                       │
+  │ Spec Ran:     recorridos.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2892)
+     as/cypress/capturas/recorridos.cy.js/01-lista-entrenamientos-REST-y-abre-los-eje               
+     rcicios-GraphQL-aplicacion.png                                                                 
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/01-lista-entrenamientos-REST-y-abre-los-eje               
+     rcicios-GraphQL.png                                                                            
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2892)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-sin-tildes-y-recupera-el-ca               
+     tálogo-aplicacion.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-sin-tildes-y-recupera-el-ca               
+     tálogo.png                                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1333)
+     as/cypress/capturas/recorridos.cy.js/03-valida-el-registro-y-agrega-una-sesión-a               
+     l-plan-aplicacion.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/03-valida-el-registro-y-agrega-una-sesión-a               
+     l-plan.png                                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1000)
+     as/cypress/capturas/recorridos.cy.js/04 completa revierte conserva al recargar y               
+      quita una sesión-rutina-completada.png                                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1000)
+     as/cypress/capturas/recorridos.cy.js/correccion-conserva-avance.png                            
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1398)
+     as/cypress/capturas/recorridos.cy.js/04-completa-revierte-conserva-al-recargar-y               
+     -quita-una-sesión-aplicacion.png                                                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/04-completa-revierte-conserva-al-recargar-y               
+     -quita-una-sesión.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2168)
+     as/cypress/capturas/recorridos.cy.js/error-rest-antes-de-recuperar.png                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2892)
+     as/cypress/capturas/recorridos.cy.js/05-informa-un-error-REST-y-recupera-los-ent               
+     renamientos-aplicacion.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/05-informa-un-error-REST-y-recupera-los-ent               
+     renamientos.png                                                                                
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1000)
+     as/cypress/capturas/recorridos.cy.js/error-graphql-antes-de-recuperar.png                      
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1576)
+     as/cypress/capturas/recorridos.cy.js/06-informa-un-error-GraphQL-y-recupera-la-r               
+     utina-aplicacion.png                                                                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/06-informa-un-error-GraphQL-y-recupera-la-r               
+     utina.png                                                                                      
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2157)
+     as/cypress/capturas/recorridos.cy.js/catalogo-vacio.png                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x2892)
+     as/cypress/capturas/recorridos.cy.js/07-distingue-carga-catálogo-vacío-y-rutas-i               
+     nexistentes-aplicacion.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/07-distingue-carga-catálogo-vacío-y-rutas-i               
+     nexistentes.png                                                                                
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1000)
+     as/cypress/capturas/recorridos.cy.js/10 prioriza sesiones en curso y pendientes                
+     sobre el historial-rutina-completada.png                                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1929)
+     as/cypress/capturas/recorridos.cy.js/10-prioriza-sesiones-en-curso-y-pendientes-               
+     sobre-el-historial-aplicacion.png                                                              
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/10-prioriza-sesiones-en-curso-y-pendientes-               
+     sobre-el-historial.png                                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci     (390x4154)
+     as/cypress/capturas/recorridos.cy.js/movil-catalogo.png                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci      (390x844)
+     as/cypress/capturas/recorridos.cy.js/08 permite planificar en móvil sin desborda               
+     miento-rutina-completada.png                                                                   
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci     (390x1423)
+     as/cypress/capturas/recorridos.cy.js/08-permite-planificar-en-móvil-sin-desborda               
+     miento-aplicacion.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/08-permite-planificar-en-móvil-sin-desborda               
+     miento.png                                                                                     
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  recorridos.cy.js                         00:20        9        9        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:20        9        9        -        -        -  
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 158 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          1 found (produccion.cy.js)                                                     │
+  │ Searched:       cypress/e2e/produccion.cy.js                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  produccion.cy.js                                                                (1 of 1)
+
+
+  Compilación de producción
+    ✓ 09 ignora simulaciones mantiene servicios mock y conserva el plan al recargar (1947ms)
+
+
+  1 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  3                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     produccion.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1000)
+     as/cypress/capturas/produccion.cy.js/09 ignora simulaciones mantiene servicios m               
+     ock y conserva el plan al recargar-rutina-completada.png                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1440x1333)
+     as/cypress/capturas/produccion.cy.js/09-ignora-simulaciones-mantiene-servicios-m               
+     ock-y-conserva-el-plan-al-recargar-aplicacion.png                                              
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidenci    (1920x1113)
+     as/cypress/capturas/produccion.cy.js/09-ignora-simulaciones-mantiene-servicios-m               
+     ock-y-conserva-el-plan-al-recargar.png                                                         
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  produccion.cy.js                         00:02        1        1        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:02        1        1        -        -        -  
+

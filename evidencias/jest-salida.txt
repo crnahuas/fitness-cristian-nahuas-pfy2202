@@ -1,0 +1,41 @@
+
+> fitness-cristian-nahuas-pfy2202@1.0.0 test:coverage
+> jest --runInBand --coverage --json --outputFile=evidencias/jest-resultados.json
+
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   99.55 |      100 |   98.93 |     100 |                   
+ src               |      96 |      100 |   85.71 |     100 |                   
+  App.jsx          |     100 |      100 |     100 |     100 |                   
+  main.jsx         |   92.85 |      100 |   66.66 |     100 |                   
+ src/components    |     100 |      100 |     100 |     100 |                   
+  Icon.jsx         |     100 |      100 |     100 |     100 |                   
+  RequestState.jsx |     100 |      100 |     100 |     100 |                   
+  Routine.jsx      |     100 |      100 |     100 |     100 |                   
+  WorkoutCard.jsx  |     100 |      100 |     100 |     100 |                   
+ src/hooks         |     100 |      100 |     100 |     100 |                   
+  useResource.js   |     100 |      100 |     100 |     100 |                   
+ src/mocks         |     100 |      100 |     100 |     100 |                   
+  browser.js       |     100 |      100 |     100 |     100 |                   
+  data.js          |     100 |      100 |     100 |     100 |                   
+  handlers.js      |     100 |      100 |     100 |     100 |                   
+  schema.js        |     100 |      100 |     100 |     100 |                   
+ src/pages         |     100 |      100 |     100 |     100 |                   
+  Catalog.jsx      |     100 |      100 |     100 |     100 |                   
+  Detail.jsx       |     100 |      100 |     100 |     100 |                   
+  Plan.jsx         |     100 |      100 |     100 |     100 |                   
+  Session.jsx      |     100 |      100 |     100 |     100 |                   
+ src/services      |     100 |      100 |     100 |     100 |                   
+  api.js           |     100 |      100 |     100 |     100 |                   
+ src/state         |     100 |      100 |     100 |     100 |                   
+  PlanContext.jsx  |     100 |      100 |     100 |     100 |                   
+  plan.js          |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 6 passed, 6 total
+Tests:       80 passed, 80 total
+Snapshots:   0 total
+Time:        6.801 s, estimated 7 s
+Ran all test suites.
+Test results written to: evidencias/jest-resultados.json

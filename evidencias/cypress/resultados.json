@@ -1,0 +1,647 @@
+[
+  {
+    "mode": "desarrollo",
+    "browserName": "chrome",
+    "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "browserVersion": "158.0.8127.109",
+    "config": {
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "video": false,
+      "screenshotOnRunFailure": true,
+      "screenshotsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas",
+      "trashAssetsBeforeRuns": false,
+      "retries": 0,
+      "defaultCommandTimeout": 10000,
+      "baseUrl": "http://127.0.0.1:5178",
+      "specPattern": "cypress/e2e/recorridos.cy.js",
+      "supportFile": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/support/e2e.js",
+      "testIsolation": true,
+      "projectRoot": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8",
+      "projectName": "semana 8",
+      "configFile": "cypress.config.js",
+      "isTextTerminal": true,
+      "animationDistanceThreshold": 5,
+      "arch": "arm64",
+      "blockHosts": null,
+      "chromeWebSecurity": true,
+      "clientCertificates": [],
+      "defaultBrowser": null,
+      "downloadsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/downloads",
+      "env": {},
+      "expose": {},
+      "experimentalCspAllowList": false,
+      "experimentalInteractiveRunEvents": false,
+      "experimentalRunAllSpecs": false,
+      "experimentalModifyObstructiveThirdPartyCode": false,
+      "injectDocumentDomain": false,
+      "experimentalOriginDependencies": false,
+      "experimentalSingleTabRunMode": false,
+      "experimentalWebKitSupport": false,
+      "visibilityStrategy": "modern",
+      "fileServerFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8",
+      "fixturesFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/fixtures",
+      "forceHttp1": false,
+      "excludeSpecPattern": "*.hot-update.js",
+      "includeShadowDom": false,
+      "justInTimeCompile": true,
+      "keystrokeDelay": null,
+      "manageBrowserMemory": true,
+      "modifyObstructiveCode": true,
+      "numTestsKeptInMemory": 0,
+      "platform": "darwin",
+      "pageLoadTimeout": 60000,
+      "port": 63140,
+      "projectId": null,
+      "redirectionLimit": 20,
+      "removeSRIAttributes": false,
+      "reporter": "spec",
+      "reporterOptions": null,
+      "requestTimeout": 5000,
+      "resolvedNodePath": "/usr/local/bin/node",
+      "resolvedNodeVersion": "24.21.0",
+      "responseTimeout": 30000,
+      "slowTestThreshold": 10000,
+      "scrollBehavior": "top",
+      "taskTimeout": 60000,
+      "trustedCertificates": [],
+      "userAgent": null,
+      "videoCompression": false,
+      "videosFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/videos",
+      "waitForAnimations": true,
+      "watchForFileChanges": false,
+      "browsers": [
+        {
+          "channel": "stable",
+          "displayName": "Chrome",
+          "family": "chromium",
+          "majorVersion": "158",
+          "name": "chrome",
+          "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "version": "158.0.8127.109"
+        },
+        {
+          "channel": "stable",
+          "displayName": "Electron",
+          "family": "chromium",
+          "majorVersion": 150,
+          "name": "electron",
+          "path": "",
+          "version": "150.0.7871.250"
+        }
+      ],
+      "cypressBinaryRoot": "/Users/cristian/Library/Caches/Cypress/16.5.0/Cypress.app/Contents/Resources/app",
+      "hosts": null,
+      "isInteractive": false,
+      "version": "16.5.0",
+      "testingType": "e2e",
+      "browser": null,
+      "cypressInternalEnv": "production"
+    },
+    "cypressVersion": "16.5.0",
+    "endedTestsAt": "2026-12-14T03:12:55.497Z",
+    "osName": "darwin",
+    "osVersion": "macOS - 27.2.1",
+    "runs": [
+      {
+        "error": null,
+        "reporter": "spec",
+        "reporterStats": {
+          "suites": 1,
+          "tests": 9,
+          "passes": 9,
+          "pending": 0,
+          "failures": 0,
+          "start": "2026-12-14T03:12:34.851Z",
+          "end": "2026-12-14T03:12:55.498Z",
+          "duration": 20647
+        },
+        "screenshots": [
+          {
+            "height": 2892,
+            "name": "01-lista-entrenamientos-REST-y-abre-los-ejercicios-GraphQL-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/01-lista-entrenamientos-REST-y-abre-los-ejercicios-GraphQL-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:35.961Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "01-lista-entrenamientos-REST-y-abre-los-ejercicios-GraphQL",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/01-lista-entrenamientos-REST-y-abre-los-ejercicios-GraphQL.png",
+            "takenAt": "2026-12-14T03:12:36.503Z",
+            "width": 1920
+          },
+          {
+            "height": 2892,
+            "name": "02-filtra-busca-sin-tildes-y-recupera-el-catálogo-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/02-filtra-busca-sin-tildes-y-recupera-el-catálogo-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:37.997Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "02-filtra-busca-sin-tildes-y-recupera-el-catálogo",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/02-filtra-busca-sin-tildes-y-recupera-el-catálogo.png",
+            "takenAt": "2026-12-14T03:12:38.544Z",
+            "width": 1920
+          },
+          {
+            "height": 1333,
+            "name": "03-valida-el-registro-y-agrega-una-sesión-al-plan-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/03-valida-el-registro-y-agrega-una-sesión-al-plan-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:39.664Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "03-valida-el-registro-y-agrega-una-sesión-al-plan",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/03-valida-el-registro-y-agrega-una-sesión-al-plan.png",
+            "takenAt": "2026-12-14T03:12:39.901Z",
+            "width": 1920
+          },
+          {
+            "height": 1000,
+            "name": "04 completa revierte conserva al recargar y quita una sesión-rutina-completada",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/04 completa revierte conserva al recargar y quita una sesión-rutina-completada.png",
+            "takenAt": "2026-12-14T03:12:41.374Z",
+            "width": 1440
+          },
+          {
+            "height": 1000,
+            "name": "correccion-conserva-avance",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/correccion-conserva-avance.png",
+            "takenAt": "2026-12-14T03:12:42.123Z",
+            "width": 1440
+          },
+          {
+            "height": 1398,
+            "name": "04-completa-revierte-conserva-al-recargar-y-quita-una-sesión-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/04-completa-revierte-conserva-al-recargar-y-quita-una-sesión-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:42.480Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "04-completa-revierte-conserva-al-recargar-y-quita-una-sesión",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/04-completa-revierte-conserva-al-recargar-y-quita-una-sesión.png",
+            "takenAt": "2026-12-14T03:12:42.717Z",
+            "width": 1920
+          },
+          {
+            "height": 2168,
+            "name": "error-rest-antes-de-recuperar",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/error-rest-antes-de-recuperar.png",
+            "takenAt": "2026-12-14T03:12:43.390Z",
+            "width": 1440
+          },
+          {
+            "height": 2892,
+            "name": "05-informa-un-error-REST-y-recupera-los-entrenamientos-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/05-informa-un-error-REST-y-recupera-los-entrenamientos-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:44.258Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "05-informa-un-error-REST-y-recupera-los-entrenamientos",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/05-informa-un-error-REST-y-recupera-los-entrenamientos.png",
+            "takenAt": "2026-12-14T03:12:44.807Z",
+            "width": 1920
+          },
+          {
+            "height": 1000,
+            "name": "error-graphql-antes-de-recuperar",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/error-graphql-antes-de-recuperar.png",
+            "takenAt": "2026-12-14T03:12:45.249Z",
+            "width": 1440
+          },
+          {
+            "height": 1576,
+            "name": "06-informa-un-error-GraphQL-y-recupera-la-rutina-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/06-informa-un-error-GraphQL-y-recupera-la-rutina-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:45.606Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "06-informa-un-error-GraphQL-y-recupera-la-rutina",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/06-informa-un-error-GraphQL-y-recupera-la-rutina.png",
+            "takenAt": "2026-12-14T03:12:45.881Z",
+            "width": 1920
+          },
+          {
+            "height": 2157,
+            "name": "catalogo-vacio",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/catalogo-vacio.png",
+            "takenAt": "2026-12-14T03:12:47.572Z",
+            "width": 1440
+          },
+          {
+            "height": 2892,
+            "name": "07-distingue-carga-catálogo-vacío-y-rutas-inexistentes-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/07-distingue-carga-catálogo-vacío-y-rutas-inexistentes-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:48.643Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "07-distingue-carga-catálogo-vacío-y-rutas-inexistentes",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/07-distingue-carga-catálogo-vacío-y-rutas-inexistentes.png",
+            "takenAt": "2026-12-14T03:12:49.205Z",
+            "width": 1920
+          },
+          {
+            "height": 1000,
+            "name": "10 prioriza sesiones en curso y pendientes sobre el historial-rutina-completada",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/10 prioriza sesiones en curso y pendientes sobre el historial-rutina-completada.png",
+            "takenAt": "2026-12-14T03:12:50.900Z",
+            "width": 1440
+          },
+          {
+            "height": 1929,
+            "name": "10-prioriza-sesiones-en-curso-y-pendientes-sobre-el-historial-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/10-prioriza-sesiones-en-curso-y-pendientes-sobre-el-historial-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:52.336Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "10-prioriza-sesiones-en-curso-y-pendientes-sobre-el-historial",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/10-prioriza-sesiones-en-curso-y-pendientes-sobre-el-historial.png",
+            "takenAt": "2026-12-14T03:12:52.660Z",
+            "width": 1920
+          },
+          {
+            "height": 4154,
+            "name": "movil-catalogo",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/movil-catalogo.png",
+            "takenAt": "2026-12-14T03:12:53.429Z",
+            "width": 390
+          },
+          {
+            "height": 844,
+            "name": "08 permite planificar en móvil sin desbordamiento-rutina-completada",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/08 permite planificar en móvil sin desbordamiento-rutina-completada.png",
+            "takenAt": "2026-12-14T03:12:54.922Z",
+            "width": 390
+          },
+          {
+            "height": 1423,
+            "name": "08-permite-planificar-en-móvil-sin-desbordamiento-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/08-permite-planificar-en-móvil-sin-desbordamiento-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:55.175Z",
+            "width": 390
+          },
+          {
+            "height": 1113,
+            "name": "08-permite-planificar-en-móvil-sin-desbordamiento",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/recorridos.cy.js/08-permite-planificar-en-móvil-sin-desbordamiento.png",
+            "takenAt": "2026-12-14T03:12:55.302Z",
+            "width": 1920
+          }
+        ],
+        "spec": {
+          "absolute": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/e2e/recorridos.cy.js",
+          "fileExtension": ".js",
+          "fileName": "recorridos",
+          "name": "recorridos.cy.js",
+          "relative": "cypress/e2e/recorridos.cy.js"
+        },
+        "stats": {
+          "duration": 20648,
+          "endedAt": "2026-12-14T03:12:55.497Z",
+          "failures": 0,
+          "passes": 9,
+          "pending": 0,
+          "skipped": 0,
+          "startedAt": "2026-12-14T03:12:34.849Z",
+          "suites": 1,
+          "tests": 9
+        },
+        "tests": [
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2050,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "01 lista entrenamientos REST y abre los ejercicios GraphQL"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 1919,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "02 filtra busca sin tildes y recupera el catálogo"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 1275,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "03 valida el registro y agrega una sesión al plan"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2807,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "04 completa revierte conserva al recargar y quita una sesión"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2167,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "05 informa un error REST y recupera los entrenamientos"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 999,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "06 informa un error GraphQL y recupera la rutina"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 3525,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "07 distingue carga catálogo vacío y rutas inexistentes"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 3239,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "10 prioriza sesiones en curso y pendientes sobre el historial"
+            ]
+          },
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2645,
+            "state": "passed",
+            "title": [
+              "Pulso: entrenamientos y seguimiento",
+              "08 permite planificar en móvil sin desbordamiento"
+            ]
+          }
+        ],
+        "video": null
+      }
+    ],
+    "startedTestsAt": "2026-12-14T03:12:34.849Z",
+    "totalDuration": 20648,
+    "totalFailed": 0,
+    "totalPassed": 9,
+    "totalPending": 0,
+    "totalSkipped": 0,
+    "totalSuites": 1,
+    "totalTests": 9
+  },
+  {
+    "mode": "produccion",
+    "browserName": "chrome",
+    "browserPath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "browserVersion": "158.0.8127.109",
+    "config": {
+      "viewportWidth": 1440,
+      "viewportHeight": 1000,
+      "video": false,
+      "screenshotOnRunFailure": true,
+      "screenshotsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas",
+      "trashAssetsBeforeRuns": false,
+      "retries": 0,
+      "defaultCommandTimeout": 10000,
+      "baseUrl": "http://127.0.0.1:4188",
+      "specPattern": "cypress/e2e/produccion.cy.js",
+      "supportFile": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/support/e2e.js",
+      "testIsolation": true,
+      "projectRoot": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8",
+      "projectName": "semana 8",
+      "configFile": "cypress.config.js",
+      "isTextTerminal": true,
+      "animationDistanceThreshold": 5,
+      "arch": "arm64",
+      "blockHosts": null,
+      "chromeWebSecurity": true,
+      "clientCertificates": [],
+      "defaultBrowser": null,
+      "downloadsFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/downloads",
+      "env": {},
+      "expose": {},
+      "experimentalCspAllowList": false,
+      "experimentalInteractiveRunEvents": false,
+      "experimentalRunAllSpecs": false,
+      "experimentalModifyObstructiveThirdPartyCode": false,
+      "injectDocumentDomain": false,
+      "experimentalOriginDependencies": false,
+      "experimentalSingleTabRunMode": false,
+      "experimentalWebKitSupport": false,
+      "visibilityStrategy": "modern",
+      "fileServerFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8",
+      "fixturesFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/fixtures",
+      "forceHttp1": false,
+      "excludeSpecPattern": "*.hot-update.js",
+      "includeShadowDom": false,
+      "justInTimeCompile": true,
+      "keystrokeDelay": null,
+      "manageBrowserMemory": true,
+      "modifyObstructiveCode": true,
+      "numTestsKeptInMemory": 0,
+      "platform": "darwin",
+      "pageLoadTimeout": 60000,
+      "port": 63232,
+      "projectId": null,
+      "redirectionLimit": 20,
+      "removeSRIAttributes": false,
+      "reporter": "spec",
+      "reporterOptions": null,
+      "requestTimeout": 5000,
+      "resolvedNodePath": "/usr/local/bin/node",
+      "resolvedNodeVersion": "24.21.0",
+      "responseTimeout": 30000,
+      "slowTestThreshold": 10000,
+      "scrollBehavior": "top",
+      "taskTimeout": 60000,
+      "trustedCertificates": [],
+      "userAgent": null,
+      "videoCompression": false,
+      "videosFolder": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/videos",
+      "waitForAnimations": true,
+      "watchForFileChanges": false,
+      "browsers": [
+        {
+          "channel": "stable",
+          "displayName": "Chrome",
+          "family": "chromium",
+          "majorVersion": "158",
+          "name": "chrome",
+          "path": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "version": "158.0.8127.109"
+        },
+        {
+          "channel": "stable",
+          "displayName": "Electron",
+          "family": "chromium",
+          "majorVersion": 150,
+          "name": "electron",
+          "path": "",
+          "version": "150.0.7871.250"
+        }
+      ],
+      "cypressBinaryRoot": "/Users/cristian/Library/Caches/Cypress/16.5.0/Cypress.app/Contents/Resources/app",
+      "hosts": null,
+      "isInteractive": false,
+      "version": "16.5.0",
+      "testingType": "e2e",
+      "browser": null,
+      "cypressInternalEnv": "production"
+    },
+    "cypressVersion": "16.5.0",
+    "endedTestsAt": "2026-12-14T03:13:00.274Z",
+    "osName": "darwin",
+    "osVersion": "macOS - 27.2.1",
+    "runs": [
+      {
+        "error": null,
+        "reporter": "spec",
+        "reporterStats": {
+          "suites": 1,
+          "tests": 1,
+          "passes": 1,
+          "pending": 0,
+          "failures": 0,
+          "start": "2026-12-14T03:12:57.832Z",
+          "end": "2026-12-14T03:13:00.276Z",
+          "duration": 2444
+        },
+        "screenshots": [
+          {
+            "height": 1000,
+            "name": "09 ignora simulaciones mantiene servicios mock y conserva el plan al recargar-rutina-completada",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/produccion.cy.js/09 ignora simulaciones mantiene servicios mock y conserva el plan al recargar-rutina-completada.png",
+            "takenAt": "2026-12-14T03:12:59.420Z",
+            "width": 1440
+          },
+          {
+            "height": 1333,
+            "name": "09-ignora-simulaciones-mantiene-servicios-mock-y-conserva-el-plan-al-recargar-aplicacion",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/produccion.cy.js/09-ignora-simulaciones-mantiene-servicios-mock-y-conserva-el-plan-al-recargar-aplicacion.png",
+            "takenAt": "2026-12-14T03:12:59.852Z",
+            "width": 1440
+          },
+          {
+            "height": 1113,
+            "name": "09-ignora-simulaciones-mantiene-servicios-mock-y-conserva-el-plan-al-recargar",
+            "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/evidencias/cypress/capturas/produccion.cy.js/09-ignora-simulaciones-mantiene-servicios-mock-y-conserva-el-plan-al-recargar.png",
+            "takenAt": "2026-12-14T03:13:00.082Z",
+            "width": 1920
+          }
+        ],
+        "spec": {
+          "absolute": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 8/cypress/e2e/produccion.cy.js",
+          "fileExtension": ".js",
+          "fileName": "produccion",
+          "name": "produccion.cy.js",
+          "relative": "cypress/e2e/produccion.cy.js"
+        },
+        "stats": {
+          "duration": 2444,
+          "endedAt": "2026-12-14T03:13:00.274Z",
+          "failures": 0,
+          "passes": 1,
+          "pending": 0,
+          "skipped": 0,
+          "startedAt": "2026-12-14T03:12:57.830Z",
+          "suites": 1,
+          "tests": 1
+        },
+        "tests": [
+          {
+            "attempts": [
+              {
+                "state": "passed"
+              }
+            ],
+            "displayError": null,
+            "duration": 2441,
+            "state": "passed",
+            "title": [
+              "Compilación de producción",
+              "09 ignora simulaciones mantiene servicios mock y conserva el plan al recargar"
+            ]
+          }
+        ],
+        "video": null
+      }
+    ],
+    "startedTestsAt": "2026-12-14T03:12:57.830Z",
+    "totalDuration": 2444,
+    "totalFailed": 0,
+    "totalPassed": 1,
+    "totalPending": 0,
+    "totalSkipped": 0,
+    "totalSuites": 1,
+    "totalTests": 1
+  }
+]

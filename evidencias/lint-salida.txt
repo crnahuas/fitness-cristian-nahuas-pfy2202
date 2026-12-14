@@ -1,0 +1,4 @@
+
+> fitness-cristian-nahuas-pfy2202@1.0.0 lint
+> eslint . --max-warnings 0
+

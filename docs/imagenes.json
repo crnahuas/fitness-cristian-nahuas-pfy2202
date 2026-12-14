@@ -1,0 +1,51 @@
+[
+  {
+    "file": "public/images/cardio.webp",
+    "author": "Jeremy Stewart",
+    "source": "https://unsplash.com/photos/a-woman-running-down-a-path-in-a-park-kiH61UDVAVY",
+    "image": "https://images.unsplash.com/photo-1631899477678-9d3c5aeded2d",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/tren-superior.webp",
+    "author": "Alora Griffiths",
+    "source": "https://unsplash.com/photos/man-holding-two-dumbbells-sAKQGX1Krs8",
+    "image": "https://images.unsplash.com/photo-1532384555668-bc0c32a17ffd",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/intervalos.webp",
+    "author": "Geronimo Giqueaux",
+    "source": "https://unsplash.com/photos/two-women-running-on-park-ahPZamckL7A",
+    "image": "https://images.unsplash.com/photo-1575821511074-7ac854c4e174",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/movilidad.webp",
+    "author": "Alex Shaw",
+    "source": "https://unsplash.com/photos/woman-in-green-tank-top-and-gray-leggings-doing-yoga-c8OztuGU5r8",
+    "image": "https://images.unsplash.com/photo-1599447421422-6324d1de4cd6",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/entrenamiento.webp",
+    "author": "Victor Freitas",
+    "source": "https://unsplash.com/photos/WvDYdXDzkhs",
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/fuerza.webp",
+    "author": "Victor Freitas",
+    "source": "https://unsplash.com/photos/person-lifting-barbell-in-gym-vqDAUejnwKw",
+    "image": "https://images.unsplash.com/photo-1521804906057-1df8fdb718b7",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "file": "public/images/recuperacion.webp",
+    "author": "Margaret Young",
+    "source": "https://unsplash.com/photos/woman-in-triangle-pose-on-yoga-mat-isSCes7MA9o",
+    "image": "https://images.unsplash.com/photo-1767611090899-163209a4ead1",
+    "license": "https://unsplash.com/license"
+  }
+]
